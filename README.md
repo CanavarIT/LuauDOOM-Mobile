@@ -12,6 +12,8 @@
 
 [English](README.md) · [Русский](README.ru.md)
 
+### [▶ Play on Roblox](https://www.roblox.com/share?code=19171b3559edea4eb548c35cf99d6212&type=ExperienceDetails&stamp=1796454415390)
+
 </div>
 
 ---
@@ -19,6 +21,10 @@
 This project runs the existing [LuauDOOM](https://github.com/vantoanvh/LuauDOOM) engine (a Luau port of the original DOOM source) inside a Roblox experience and adds a touch interface on top. It is **not** a new engine: the original code is converted for the stock Roblox client and driven by a small host script.
 
 The whole pipeline works on an Android phone with Termux. No PC and no Roblox Studio.
+
+## Play
+
+Try the game right now: **[LuauDOOM Mobile on Roblox](https://www.roblox.com/share?code=19171b3559edea4eb548c35cf99d6212&type=ExperienceDetails&stamp=1796454415390)**. Open the link on your phone and press Play.
 
 ## Screenshots
 
