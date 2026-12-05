@@ -1,0 +1,16 @@
+# Never commit game data or build output
+*.wad
+*.WAD
+*.rbxl
+*.rbxlx
+dist/
+
+# Secrets
+.env
+*.key
+
+# Local copies of the engine and misc
+LuauDOOM-main/
+LuauDOOM-main.zip
+__pycache__/
+*.pyc
