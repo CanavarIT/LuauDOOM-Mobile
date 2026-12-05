@@ -12,6 +12,8 @@
 
 [English](README.md) · [Русский](README.ru.md)
 
+### [▶ Играть в Roblox](https://www.roblox.com/share?code=19171b3559edea4eb548c35cf99d6212&type=ExperienceDetails&stamp=1796454415390)
+
 </div>
 
 ---
@@ -19,6 +21,10 @@
 Проект запускает готовый движок [LuauDOOM](https://github.com/vantoanvh/LuauDOOM) (порт исходников оригинального DOOM на Luau) внутри Roblox и добавляет сенсорный интерфейс. Это **не** новый движок: оригинальный код адаптируется под обычный клиент Roblox и управляется небольшим скриптом-хостом.
 
 Весь процесс работает на Android-телефоне через Termux. Без компьютера и без Roblox Studio.
+
+## Играть
+
+Попробуйте игру прямо сейчас: **[LuauDOOM Mobile в Roblox](https://www.roblox.com/share?code=19171b3559edea4eb548c35cf99d6212&type=ExperienceDetails&stamp=1796454415390)**. Откройте ссылку на телефоне и нажмите Play.
 
 ## Скриншоты
 
